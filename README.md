@@ -15,6 +15,7 @@
 | [0136-single-number](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0283-move-zeroes/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/hs380102-blip/DSA-JAVA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/hs380102-blip/DSA-JAVA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Hash Table
