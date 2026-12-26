@@ -14,6 +14,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0136-single-number](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0189-rotate-array/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/hs380102-blip/DSA-JAVA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -86,4 +87,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0242-valid-anagram/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/hs380102-blip/DSA-JAVA/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
